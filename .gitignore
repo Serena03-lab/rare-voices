@@ -1,0 +1,4 @@
+# Keep continuity notes and scratch files out of the GitHub repository.
+AGENTS.md
+PROJECT_MEMORY.md
+work/
