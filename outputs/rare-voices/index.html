@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f2e9" />
+  <meta name="description" content="Rare Voices — stories from people and families living with rare disease." />
+  <title>Rare Voices</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> A living archive of rare disease stories <span class="announcement-cn">｜一座持续生长的故事档案</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Rare Voices 首页"><span class="brand-mark">r.</span><span>rare voices<small>THE HUMAN SIDE OF RARE</small></span></a>
+    <nav class="main-nav" aria-label="主导航"><a href="#stories">Stories <span>故事</span></a><a href="#about">Our why <span>关于我们</span></a><a href="#share">Share yours <span>分享故事</span></a></nav>
+    <button class="menu-button" aria-label="打开菜单">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>01 / THE COLLECTION</span><span>EST. 2025</span></p>
+        <h1>Rare is a diagnosis.<br><em>Never a definition.</em></h1>
+        <p class="hero-intro">Behind every rare disease is a life that cannot be summed up by a chart. This is a place for those lives, in their own words.</p>
+        <p class="hero-cn">罕见的是疾病，不是一个人的人生。<br>在这里，听见诊断之外的他们。</p>
+        <a class="button button-dark" href="#stories">Meet the voices <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="患者故事拼贴插画">
+        <div class="art-paper"><div class="sun"></div><div class="arch"></div><div class="figure figure-one"><i></i></div><div class="figure figure-two"><i></i></div><div class="plant plant-a">✳</div><div class="plant plant-b">✿</div><div class="art-note">MORE THAN<br>A MEDICAL FILE</div></div>
+        <div class="side-note">LIVED<br>EXPERIENCE<br><b>✳</b></div>
+        <span class="scribble">we are here</span>
+      </div>
+      <div class="hero-bottom"><span>STORIES WITH ROOM TO BREATHE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="section-label">A NOTE FROM US <span>02 / WHY WE LISTEN</span></div>
+      <div class="manifesto-content"><h2>Not a case study.<br><em>A whole human story.</em></h2><div><p>Rare disease can make people feel unseen: in clinics, in classrooms, in the everyday conversations where a diagnosis becomes the only thing others notice.</p><p>Rare Voices makes space for the parts that don’t fit in a chart: the waiting, the adapting, the joy, the people who show up, and the futures still being imagined.</p><p class="manifesto-cn">每个人都不止一种身份。我们邀请患者与家人，用自己的方式讲述生活、连接彼此，也让更多人真正看见罕见病群体。</p></div></div>
+      <div class="manifesto-stamp">LISTEN<br>WITH CARE<br><span>✳</span></div>
+    </section>
+
+    <section class="stories-section" id="stories">
+      <div class="stories-heading"><div><div class="section-label">THE STORY LIBRARY <span>03 / VOICES, NOT LABELS</span></div><h2>Meet the <em>people.</em></h2><p>Start with a diagnosis, a feeling, or simply a voice that stays with you.</p></div><div class="story-count"><strong id="count">02</strong><span>STORIES<br>SHARED</span></div></div>
+      <div class="filters">
+        <div class="filter-block"><label for="condition">EXPLORE BY CONDITION</label><select id="condition"><option value="all">All conditions</option><option value="SCA3">SCA3</option></select></div>
+        <div class="filter-block"><label for="theme">OR FIND A THEME</label><select id="theme"><option value="all">All themes</option><option value="Family & memory">Family & memory</option><option value="Everyday life">Everyday life</option></select></div>
+        <label class="search-wrap"><span>SEARCH STORIES</span><input id="search" type="search" placeholder="Name or keyword…" aria-label="搜索故事"><b>⌕</b></label>
+      </div>
+      <div class="active-filters" id="activeFilters"></div>
+      <div class="story-grid" id="storyGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No voices found yet. Try another filter.<br><span>暂时没有匹配的故事，试试其他筛选。</span></div>
+      <div class="stories-footer"><span>EVERY STORY IS A BEGINNING.</span><a href="#share">Have a story to tell? <b>Share it with us ↗</b></a></div>
+    </section>
+
+    <section class="share-section" id="share"><div class="share-flower">✳</div><div class="section-label">YOUR VOICE BELONGS HERE <span>04 / ADD YOUR STORY</span></div><h2>There is room<br>for <em>your story.</em></h2><p>You decide what to share, how to share it, and what name to use. We’ll listen first.</p><button class="button button-light" id="shareButton">Tell us your story <span>↗</span></button><small>Story submission is a demo interaction. No information is collected.</small></section>
+    <footer><a class="brand brand-footer" href="#home"><span class="brand-mark">r.</span><span>rare voices<small>THE HUMAN SIDE OF RARE</small></span></a><span>Made with care, for every voice. © 2025</span><a href="#home">BACK TO TOP ↑</a></footer>
+  </main>
+
+  <dialog id="storyDialog" class="story-dialog"><button class="dialog-close" aria-label="关闭故事">×</button><div id="dialogContent"></div></dialog>
+  <dialog id="shareDialog" class="share-dialog"><button class="dialog-close" aria-label="关闭">×</button><div class="section-label">A SAFE PLACE TO BEGIN</div><h2>Thank you for<br>being here.</h2><p>This prototype is a preview of the story submission experience. In a live site, you would be able to share a story securely and choose how it appears.</p><button class="button button-dark" id="closeShare">Got it <span>↗</span></button></dialog>
+  <script src="stories-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
